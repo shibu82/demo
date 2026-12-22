@@ -90,26 +90,23 @@
 # a+=20
 # print("Adding 20 with the given number:",a)
 
-a=50
-a*=20
-print("multiplying 20 with the given number:",a)
+# a=50
+# a*=20
+# print("multiplying 20 with the given number:",a)
 
-a=50
-a/=20
-print("dividing 20 with the given number:",a)
+# a=50
+# a/=20
+# print("dividing 20 with the given number:",a)
 
-a=50
-a%=20
-print("mod 20 with the given number:",a)
+# a=50
+# a%=20
+# print("mod 20 with the given number:",a)
 
-a=50
-a//=20
-print("float 20 with the given number:",a)
-print("Hello world")
+# a=50
+# a//=20
+# print("float 20 with the given number:",a)
 
+# a=50
+# a**=20
+# print("subtract 20 with the given number:",a)
 
-a=50
-a**=20
-print("subtract 20 with the given number:",a)
-
-print("hello")
